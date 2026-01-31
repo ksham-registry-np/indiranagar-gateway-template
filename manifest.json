@@ -1,0 +1,15 @@
+{
+    "id": "indiranagar-gateway",
+    "title": "Indiranagar API Gateway Audit",
+    "difficulty": "MEDIUM",
+    "category": "SYS",
+    "description": "Implement a 'Fail-Open' resilience pattern for an API rate-limiter.",
+    "duration": "30m",
+    "tags": [
+        "Node.js",
+        "Express",
+        "Redis",
+        "Resilience"
+    ],
+    "templateRepo": "https://github.com/ksham-registry-np/indiranagar-gateway-template"
+}
